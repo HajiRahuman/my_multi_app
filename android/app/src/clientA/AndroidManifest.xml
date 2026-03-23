@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.my_multi_app">
+
+    <application
+        android:name="${applicationName}"
+        android:label="Client A app"
+        android:icon="@mipmap/ic_launcher_clienta"
+        tools:replace="android:label,android:icon,android:name">
+    </application>
+</manifest>
